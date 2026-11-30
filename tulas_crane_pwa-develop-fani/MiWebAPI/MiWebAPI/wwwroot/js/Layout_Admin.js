@@ -1,4 +1,4 @@
-﻿/* =========================================
+/* =========================================
    CONTROL DE TEMA
    SISTEMA POR DEFECTO
 ========================================= */
@@ -238,64 +238,37 @@
 
         }
 
-
         /* =========================================
-           INYECTAR BARRA INFERIOR MÓVIL
-        ========================================= */
+              INYECTAR BARRA INFERIOR MÓVIL
+           ========================================= */
 
         if (!document.querySelector(".mobile-bottom-nav")) {
 
             const mobileNavHTML = `
-
-                <nav class="mobile-bottom-nav"
-                     aria-label="Navegación móvil">
-
-                    <a href="Dashboard.html"
-                       class="mobile-nav-item"
-                       aria-label="Inicio">
-
+                <nav class="mobile-bottom-nav" aria-label="Navegación móvil">
+                    <a href="Dashboard.html" class="mobile-nav-item" aria-label="Inicio">
                         <i class="bi bi-house-fill"></i>
                         <span>Inicio</span>
-
                     </a>
 
-                    <a href="Maquinaria.html"
-                       class="mobile-nav-item"
-                       aria-label="Maquinaria">
-
+                    <a href="Maquinaria.html" class="mobile-nav-item" aria-label="Maquinaria">
                         <i class="bi bi-truck-front"></i>
                         <span>Maquinaria</span>
-
                     </a>
 
-                    <a href="Empleados.html"
-                       class="mobile-nav-item"
-                       aria-label="Empleados">
-
+                    <a href="Empleados.html" class="mobile-nav-item" aria-label="Empleados">
                         <i class="bi bi-people"></i>
                         <span>Personal</span>
-
                     </a>
 
-                    <a href="Calendario.html"
-                       class="mobile-nav-item"
-                       aria-label="Calendario">
-
+                    <a href="Calendario.html" class="mobile-nav-item" aria-label="Calendario">
                         <i class="bi bi-calendar3"></i>
                         <span>Agenda</span>
-
                     </a>
-
-                    /*FInanzas*/
-
                 </nav>
-
             `;
 
-            document.body.insertAdjacentHTML(
-                "beforeend",
-                mobileNavHTML
-            );
+            document.body.insertAdjacentHTML("beforeend", mobileNavHTML);
 
         }
 
