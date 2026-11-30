@@ -1,4 +1,4 @@
-﻿/* =========================================
+/* =========================================
    HEADER ADMINISTRATIVO - TULA'S CRANE
    ========================================= */
 
@@ -318,7 +318,7 @@ body {
         min-height: 66px;
         padding: 7px 6px max(7px, env(safe-area-inset-bottom));
         display: grid !important;
-        grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
         align-items: center;
         gap: 4px;
         border-top: 1px solid var(--tc-border);
